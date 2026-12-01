@@ -120,7 +120,7 @@ dev-python/param 1.12.3: Make Python code clearer and more reliable by declaring
 dev-python/partd 1.4.2: Appendable key-value storage
 dev-python/persim 0.3.8: Distances and representations of persistence diagrams
 dev-python/photutils 1.6.0: Affiliated package for image photometry utilities
-dev-python/plac 1.4.5: Parsing the Command Line the Easy Way
+dev-python/plac 1.4.7: Parsing the Command Line the Easy Way
 dev-python/probeinterface 0.2.20: Python package to handle probe layout, geometry and wiring to device
 dev-python/prov 2.0.0: W3C provenance data dodel library
 dev-python/py2bit 1.0.1: Python library for accessing 2bit files
@@ -149,6 +149,7 @@ dev-python/reretry 0.11.8: An easy-to-use but functional retry decorator in pyth
 dev-python/resample 1.10.1: Randomization-based inference in Python
 dev-python/ripser 0.6.15: python frontend for the fast ripser tda tool
 dev-python/scooby 0.5.7-r1: Easily report Python package versions and hardware resources
+dev-python/scverse-misc 0.1.8: Shared utilities and settings for scverse packages
 dev-python/session-info2 0.4.2: Display Python session information and package versions
 dev-python/smart-open 9.0.2: Utils for streaming large files (S3, HDFS, gzip, bz2...)
 dev-python/snakemake 9.19.0: Make-like task language
