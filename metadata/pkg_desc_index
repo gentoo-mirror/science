@@ -138,7 +138,7 @@ dev-python/pysolar 0.13: Collection of Python libraries for simulating the irrad
 dev-python/pytest-doctestplus 0.12.1: Pytest plugin with advanced doctest features
 dev-python/python-gantt 0.6.0_p20200809-r1: Draw Gantt charts from Python
 dev-python/python-igraph 0.10.4: Python interface for igraph
-dev-python/python-rapidjson 1.21 1.23: Python wrapper around rapidjson
+dev-python/python-rapidjson 1.23-r1: Python wrapper around rapidjson
 dev-python/pyviz_comms 2.2.0-r1: Bidirectional communication for the HoloViz ecosystem
 dev-python/pyvote 0.1-r1: Estimate the probability of votes changing election outcomes
 dev-python/pyzo 4.12.7: The Python IDE for scientific computing
@@ -169,7 +169,7 @@ dev-python/sphinx-automodapi 0.14.1-r1: Sphinx extension for auto-generating API
 dev-python/sphinxcontrib-napoleon 0.7-r1: Allow a different format in dosctrings for better clarity
 dev-python/spikeinterface 0.99.1: A Python-based module for creating flexible and robust spike sorting pipelines.
 dev-python/spur 0.3.23: Run commands locally or over SSH using the same interface
-dev-python/sqlmodel 0.0.37: SQL databases in Python, designed for simplicity, compatibility, and robustness.
+dev-python/sqlmodel 0.0.51: SQL databases in Python, designed for simplicity, compatibility, and robustness
 dev-python/stopit 1.1.2: Timeout control decorator and context managers
 dev-python/tex2pix 0.3.1: Lightweight renderer of LaTeX to a variety of graphics formats
 dev-python/texext 0.6.7: Sphinx extensions for working with LaTeX math
