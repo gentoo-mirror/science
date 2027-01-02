@@ -1,0 +1,16 @@
+BDEPEND=virtual/pkgconfig dev-build/make >=dev-build/cmake-3.28.5 virtual/fortran
+DEFINED_PHASES=compile configure install prepare setup test unpack
+DEPEND=x11-libs/motif:0 x11-libs/libXaw x11-libs/libXau virtual/lapack dev-lang/cfortran x11-libs/xbae net-libs/libnsl virtual/libcrypt:= virtual/fortran
+DESCRIPTION=CERN program library for High Energy Physics
+EAPI=8
+HOMEPAGE=https://cernlib.web.cern.ch/cernlib/
+INHERIT=cmake fortran-2 flag-o-matic
+IUSE=+static-libs
+KEYWORDS=~amd64
+LICENSE=BSD LGPL-2+ GPL-1+
+RDEPEND=x11-libs/motif:0 x11-libs/libXaw x11-libs/libXau virtual/lapack dev-lang/cfortran x11-libs/xbae net-libs/libnsl virtual/libcrypt:= virtual/fortran
+RESTRICT=mirror
+SLOT=0
+SRC_URI=https://cernlib.web.cern.ch/download/2026_source/tar/cernlib-cernlib-2026.11.01.1-free.tar.gz
+_eclasses_=toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	flag-o-matic	fd3558f73f6503093adee69adf41020d	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	ninja-utils	d063ea1900a793f93eb095010d6d9156	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	cmake	3530055400d05e64deaba3042af30af6	fortran-2	ae6d43513003405bd4a48698fc20370a
+_md5_=2c52342b167f4ef5899a530b5136448b

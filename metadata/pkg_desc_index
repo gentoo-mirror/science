@@ -63,7 +63,7 @@ dev-python/connection_pool 0.0.3: Thread safe connection pool
 dev-python/cymbal 1.0.0-r1: Add functionality missing from the python libclang bindings
 dev-python/dandi-schema 0.9.1: Schemata for DANDI archive project
 dev-python/dask 2026.11.0: Flexible parallel computing library for analytics
-dev-python/dask-awkward 2025.3.0 2025.5.0 2025.9.0: Native Dask collection for awkward arrays, and the library to use it.
+dev-python/dask-awkward 2025.9.0 2026.12.0: Native Dask collection for awkward arrays, and the library to use it
 dev-python/dask-histogram 2025.2.0: Histograms with task scheduling.
 dev-python/datrie 0.8.3: Implements a topological sort algorithm
 dev-python/delegator 0.1.1-r1: Subprocesses for Humans 2.0.
@@ -484,9 +484,9 @@ sci-misc/pqdump 0.1.0: simple program to dump Parquet files
 sci-misc/praat 6.1.42: Speech analysis and synthesis
 sci-misc/stanford-parser 4.2.0: Stanfords statistical natural language parsers
 sci-misc/stanford-tagger 4.2.0: Stanfords log linear POS taggers
-sci-physics/apfelxx 4.8.0: Object oriented rewriting of the APFEL evolution code
+sci-physics/apfelxx 4.8.0 4.10.0: Object oriented rewriting of the APFEL evolution code
 sci-physics/atompaw 4.1.1.0: PAW atomic data generator
-sci-physics/cernlib 2023.10.31.0-r2 2024.06.12.0: CERN program library for High Energy Physics
+sci-physics/cernlib 2023.10.31.0-r2 2024.06.12.0 2026.11.01.1: CERN program library for High Energy Physics
 sci-physics/collier 1.2.8 1.2.10: A Complex One-Loop LIbrary with Extended Regularizations
 sci-physics/cuttools 1.8.2 1.9.3-r1 2.0.0 2.0.0-r1 2.0.0-r2: Computing 1-loop amplitudes at the integrand level
 sci-physics/decaylanguage 0.18.5: DecayLanguage: describe, manipulate and convert particle decays
@@ -534,7 +534,7 @@ sci-physics/sherpa 3.0.1-r1 9999: Simulation of High-Energy Reactions of PArticl
 sci-physics/spheno 3.3.8-r1 4.0.5: SPheno stands for S(upersymmetric) Pheno(menology)
 sci-physics/stdhep 5.6.1 9999: StdHEP: Standard HEP
 sci-physics/tauola 1.1.8-r1: Tau decay Monte Carlo generator
-sci-physics/uproot 5.3.1 5.4.1 5.5.1: ROOT I/O in pure Python and Numpy.
+sci-physics/uproot 5.5.1 5.7.9: ROOT I/O in pure Python and Numpy
 sci-visualization/clip 0.7-r1: command line chart creator
 sci-visualization/fiji-bin 20260307_p1417: ImageJ distribution with a lot of plugins for scientific image processing
 sci-visualization/forge 1.0.5 1.0.7 9999: High Performance Visualizations for ArrayFire
