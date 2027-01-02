@@ -35,6 +35,7 @@ dev-perl/go-db-perl 0.04-r1: Gene Ontology Database perl API
 dev-python/MagnetoResistance-tool 0.0.4: Create calibration matrix to correct for magneto-resistance in resistive sensors
 dev-python/affine 2.3.0: Library for handling affine transformations of the plane
 dev-python/aiohttp-retry 2.8.3: Simple retry client for aiohttp
+dev-python/anndata 0.13.4: Handling annotated data matrices in memory and on disk
 dev-python/annexremote 1.6.5: Helper module to easily develop git-annex remotes
 dev-python/anys 0.2.1: Matchers for pytest
 dev-python/archspec 0.2.4 0.2.5: Labels for various aspects of a system architecture like CPU, etc.
@@ -56,13 +57,12 @@ dev-python/ccdproc 2.3.0-r1: Astropy affiliated package for reducing optical/IR 
 dev-python/cffconvert 2.0.0: Command line program to validate and convert CITATION.cff files.
 dev-python/cligj 0.7.2: Library for processing GeoJSON commands
 dev-python/colorcet 3.0.1: Collection of perceptually uniform colormaps
-dev-python/colormath 3.0.0: Easy color scales and color conversion for Python
 dev-python/colormath2 3.0.3: Easy color scales and color conversion for Python
-dev-python/conda-inject 1.3.1: Helper functions for injecting a conda environment into the current python environment
+dev-python/conda-inject 1.3.2: Helper functions for injecting a conda environment into the current python environment
 dev-python/connection_pool 0.0.3: Thread safe connection pool
 dev-python/cymbal 1.0.0-r1: Add functionality missing from the python libclang bindings
 dev-python/dandi-schema 0.9.1: Schemata for DANDI archive project
-dev-python/dask 2026.8.0: Flexible parallel computing library for analytics
+dev-python/dask 2026.11.0: Flexible parallel computing library for analytics
 dev-python/dask-awkward 2025.3.0 2025.5.0 2025.9.0: Native Dask collection for awkward arrays, and the library to use it.
 dev-python/dask-histogram 2025.2.0: Histograms with task scheduling.
 dev-python/datrie 0.8.3: Implements a topological sort algorithm
@@ -74,6 +74,7 @@ dev-python/donfig 0.8.1_p1: Configure a package including defaults, env variable
 dev-python/dpath 2.2.0: Accessing and searching dictionaries via /slashed/paths
 dev-python/extension-helpers 1.0.0: Utilities for building and installing packages in the Astropy ecosystem
 dev-python/ezdxf 0.16.5-r1: Python interface to DXF
+dev-python/fast-array-utils 1.6.0: Fast array operations and conversions for scientific Python
 dev-python/fiona 1.9.6 1.10.1: API for reading/writing vector geospatial data
 dev-python/flexcache 0.3 9999: Saves and loads to the cache a transformed versions of a source object.
 dev-python/flexparser 0.4 9999: Saves and loads to the cache a transformed versions of a source object.
@@ -108,6 +109,7 @@ dev-python/locket 1.0.0: File-based locks for Python
 dev-python/logzero 1.7.0-r1: Robust and effective logging for Python 2 and 3
 dev-python/lzstring 1.0.4: String encoding/decoding of binary data
 dev-python/methodtools 0.4.7: Expand functools features to methods, classmethods, staticmethods
+dev-python/ml-collections 1.1.0: Configuration collections for machine learning
 dev-python/neo 0.12.0: Read and represent a wide range of neurophysiology file formats in Python
 dev-python/num2words 0.5.10-r1: Modules to convert numbers to words.
 dev-python/numba 0.68.0: NumPy aware dynamic Python compiler using LLVM
@@ -135,7 +137,7 @@ dev-python/pynndescent 0.6.0: Fast approximate nearest-neighbour search via Near
 dev-python/pynwb 2.8.1: A Python API for working with Neurodata stored in the NWB Format
 dev-python/pyout 0.7.3: Terminal styling for structured data
 dev-python/pysolar 0.13: Collection of Python libraries for simulating the irradiation by the sun
-dev-python/pytest-doctestplus 0.12.1: Pytest plugin with advanced doctest features
+dev-python/pytest-doctestplus 1.7.1: Pytest plugin with advanced doctest features
 dev-python/python-gantt 0.6.0_p20200809-r1: Draw Gantt charts from Python
 dev-python/python-igraph 0.10.4: Python interface for igraph
 dev-python/python-rapidjson 1.23-r1: Python wrapper around rapidjson
@@ -148,18 +150,20 @@ dev-python/repsep_utils 0.2 0.3 0.3.1: Utilities Supporting RepSeP-style documen
 dev-python/reretry 0.11.8: An easy-to-use but functional retry decorator in python
 dev-python/resample 1.10.1: Randomization-based inference in Python
 dev-python/ripser 0.6.15: python frontend for the fast ripser tda tool
+dev-python/scikit-misc 0.5.3: Miscellaneous tools for scientific computing
 dev-python/scooby 0.5.7-r1: Easily report Python package versions and hardware resources
 dev-python/scverse-misc 0.1.8: Shared utilities and settings for scverse packages
 dev-python/session-info2 0.4.2: Display Python session information and package versions
 dev-python/smart-open 9.0.2: Utils for streaming large files (S3, HDFS, gzip, bz2...)
-dev-python/snakemake 9.19.0: Make-like task language
-dev-python/snakemake-interface-common 1.23.0: Common functions and classes for Snakemake and its plugins
+dev-python/snakemake 9.27.2: Make-like task language
+dev-python/snakemake-interface-common 1.24.0: Common functions and classes for Snakemake and its plugins
 dev-python/snakemake-interface-executor-plugins 9.4.0: Stable interface for interactions between Snakemake and its executor plugins
-dev-python/snakemake-interface-logger-plugins 2.0.1: Snakemake Logger Plugin Interface
+dev-python/snakemake-interface-logger-plugins 2.1.0: Snakemake Logger Plugin Interface
 dev-python/snakemake-interface-report-plugins 1.3.0: The interface for Snakemake report plugins
 dev-python/snakemake-interface-scheduler-plugins 2.0.2: The interface for Snakemake scheduler plugins
-dev-python/snakemake-interface-storage-plugins 4.4.1: Stable interface for interactions between Snakemake and its storage plugins
+dev-python/snakemake-interface-storage-plugins 4.4.1-r1: Stable interface for interactions between Snakemake and its storage plugins
 dev-python/snuggs 1.4.7: S-expressions for numpy
+dev-python/sparse 0.19.3: Sparse multidimensional arrays for scientific Python
 dev-python/spectra 0.1.0: Easy color scales and color conversion for Python
 dev-python/specutils 1.9.1: Package for spectroscopic astronomical data
 dev-python/spey 0.2.5: Smooth inference for reinterpretation studies
