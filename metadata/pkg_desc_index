@@ -38,7 +38,7 @@ dev-python/aiohttp-retry 2.8.3: Simple retry client for aiohttp
 dev-python/anndata 0.13.4: Handling annotated data matrices in memory and on disk
 dev-python/annexremote 1.6.5: Helper module to easily develop git-annex remotes
 dev-python/anys 0.2.1: Matchers for pytest
-dev-python/archspec 0.2.4 0.2.5: Labels for various aspects of a system architecture like CPU, etc.
+dev-python/archspec 0.2.5 0.2.9: Labels for various aspects of a system architecture like CPU, etc.
 dev-python/argparse-dataclass 2.0.0: Declarative CLIs with argparse and dataclasses
 dev-python/asciitree 0.3.3: ASCII trees in python
 dev-python/asdf 3.5.0: Python library for the Advanced Scientific Data Format
@@ -50,7 +50,7 @@ dev-python/astropy-helpers 4.0.1-r1: Helpers for Astropy and Affiliated packages
 dev-python/astropy-sphinx-theme 1.1-r1: The sphinx theme for Astropy and affiliated packages
 dev-python/astroquery 0.4.6: A collection of packages to access online astronomical resources
 dev-python/astroscrappy 1.1.0-r1: Speedy Cosmic Ray Annihilation Package in Python
-dev-python/autograd 1.8.0 9999: Efficiently computes derivatives of numpy code.
+dev-python/autograd 1.8.0 1.9.1 9999: Efficiently computes derivatives of numpy code.
 dev-python/bokeh 2.4.2: Statistical and interactive HTML plots for Python
 dev-python/boost-histogram 1.5.0 1.5.2 1.6.1 1.7.1 1.7.2: Python bindings for the C++14 Boost::Histogram library
 dev-python/ccdproc 2.3.0-r1: Astropy affiliated package for reducing optical/IR CCD data
@@ -530,7 +530,7 @@ sci-physics/recola2 2.2.5: Recursive Computation of 1-Loop Amplitudes.
 sci-physics/recola2-SM 2.2.3: RECOLA2 Standard Model
 sci-physics/samurai 2.1.1: Scattering AMplitudes from Unitarity-based Reduction Algorithm at the Integrand level.
 sci-physics/scikit-hep-testdata 0.5.8 0.6.6 0.6.9: A package to provide example files for testing and developing packages against.
-sci-physics/sherpa 3.0.1-r1 9999: Simulation of High-Energy Reactions of PArticles
+sci-physics/sherpa 3.0.1-r1 3.0.6 9999: Simulation of High-Energy Reactions of PArticles
 sci-physics/spheno 3.3.8-r1 4.0.5: SPheno stands for S(upersymmetric) Pheno(menology)
 sci-physics/stdhep 5.6.1 9999: StdHEP: Standard HEP
 sci-physics/tauola 1.1.8-r1: Tau decay Monte Carlo generator
