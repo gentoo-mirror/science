@@ -84,7 +84,7 @@ dev-python/gammapy 1.0: A Python package for gamma-ray astronomy
 dev-python/geopandas 1.0.1: Python tools for geographic data
 dev-python/gffpandas 1.2.0-r1: Python library to Filter and sort GFF3 annotations
 dev-python/google-cloud-storage 2.17.0: Google Cloud Storage API client library
-dev-python/google-crc32c 1.9.0: A python wrapper of the C library crc32c
+dev-python/google-crc32c 1.9.1: A python wrapper of the C library crc32c
 dev-python/gwcs 0.18.3-r1: Generalized World Coordinate System
 dev-python/hatch-docstring-description 1.1.1: Hatchling plugin to read the description from a package docstring
 dev-python/hdbscan 0.8.44-r1: A high performance implementation of HDBSCAN clustering
@@ -130,7 +130,7 @@ dev-python/pybedtools 0.12.1: Use BED and GFF files from python using BEDtools
 dev-python/pyct 0.6.0: Python packaging Common Tasks
 dev-python/pyerfa 2.0.1.5: Python bindings for ERFA
 dev-python/pyerrors 2.16.0: Error propagation and statistical analysis for Markov chain Monte Carlos
-dev-python/pyfaidx 0.9.1.1: Efficient pythonic random access to fasta subsequences
+dev-python/pyfaidx 0.9.4: Efficient pythonic random access to fasta subsequences
 dev-python/pynndescent 0.6.0: Fast approximate nearest-neighbour search via Nearest-Neighbour Descent
 dev-python/pynwb 2.8.1: A Python API for working with Neurodata stored in the NWB Format
 dev-python/pyout 0.7.3: Terminal styling for structured data
@@ -183,7 +183,7 @@ dev-python/wirerope 0.4.7: A wrapper interface for python callables
 dev-python/wraps 0.2.0 0.13.0: Meaningful and safe wrapping types.
 dev-python/xgboost 2.0.3 3.0.0: Scalable, Portable and Distributed Gradient Boosting Library.
 dev-python/xopen 2.0.2: Open compressed files transparently
-dev-python/yte 1.9.4: A YAML template engine with Python expressions
+dev-python/yte 1.9.5: A YAML template engine with Python expressions
 dev-python/zarr 3.4.2: Chunked, compressed, N-dimensional arrays for Python
 dev-python/zarr_checksum 0.4.0: Calculatine zarr checksums from local or cloud storage
 dev-util/f90cache 0.99c: Compiler cache for fortran
