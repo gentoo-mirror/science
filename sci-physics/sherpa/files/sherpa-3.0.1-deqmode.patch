@@ -1,0 +1,37 @@
+diff --git a/SHRiMPS/Eikonals/Single_Channel_Eikonal.H b/SHRiMPS/Eikonals/Single_Channel_Eikonal.H
+index 799ad2b85..7e41990de 100644
+--- a/SHRiMPS/Eikonals/Single_Channel_Eikonal.H
++++ b/SHRiMPS/Eikonals/Single_Channel_Eikonal.H
+@@ -2,19 +2,12 @@
+ #define SHRIMPS_Eikonals_Single_Channel_Eikonal_H
+ 
+ #include "SHRiMPS/Eikonals/Form_Factors.H"
++#include "SHRiMPS/Tools/DEQ_Solver.H"
+ #include "ATOOLS/Math/Gauss_Integrator.H"
+ #include "ATOOLS/Math/MathTools.H"
+ #include "ATOOLS/Org/Message.H"
+ 
+ namespace SHRIMPS {
+-  struct deqmode {
+-    enum code {
+-      RungeKutta4Transformed = -4,
+-      RungeKutta4            = 4,
+-      RungeKutta2            = 2
+-    };
+-  };
+-
+   class Single_Channel_Eikonal : public ATOOLS::Function_Base {
+     class Convolution2D : public ATOOLS::Function_Base {
+       class Convolution1D : public ATOOLS::Function_Base {
+diff --git a/SHRiMPS/Tools/DEQ_Solver.H b/SHRiMPS/Tools/DEQ_Solver.H
+index cdecf91b3..b560f293f 100644
+--- a/SHRiMPS/Tools/DEQ_Solver.H
++++ b/SHRiMPS/Tools/DEQ_Solver.H
+@@ -29,6 +29,7 @@ namespace SHRIMPS {
+ 
+   struct deqmode {
+     enum code {
++      RungeKutta4Transformed = -4,
+       RungeKutta4 = 4,
+       RungeKutta2 = 2,
+       SimpleEuler = 1
